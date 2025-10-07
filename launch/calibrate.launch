@@ -1,0 +1,4 @@
+<launch>
+    <rosparam command="load" file="$(find svo)/params/params.yaml"/>
+    <node pkg="svo" type="calibrate.py" name="calibrate" output = "screen"/>
+</launch> 
